@@ -99,7 +99,7 @@ export const portfolioData = {
       name: "SOFTWARE ENGINEERING",
       order: 1,
       icon: "Code2",
-      skills: ["React.js", "Node.js", "Express.js", "JavaScript (ES6+)", "PHP", "C++", "REST APIs", "Data Structures & Algorithms"]
+      skills: ["Next.js", "React.js", "Node.js", "Express.js", "JavaScript (ES6+)", "PHP", "C++", "REST APIs", "Production Hosting & Deployment", "Data Structures & Algorithms"]
     },
     {
       name: "IT ENGINEERING",
@@ -148,6 +148,50 @@ export const portfolioData = {
           "Oversee smart recycling kiosks in major public spaces including Granada Mall, Riyadh.",
           "Integrate optical sensors and barcode scanners with Express REST endpoints and SQL database records.",
           "Deliver connectivity troubleshooting, touchscreen UI maintenance, and automated threshold alerts."
+        ]
+      }
+    },
+    {
+      id: "proj-first-saudi",
+      slug: "first-saudi-factory-website",
+      title: "First Saudi Factory — Corporate Platform",
+      category: "Full-Stack / Next.js",
+      featured: true,
+      period: "2026 — Present",
+      summary: "End-to-end Next.js full-stack corporate platform for First Saudi Company — independently designed, developed, hosted, and managed in production.",
+      image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
+      tags: ["Next.js", "React", "Full-Stack", "UI/UX Design", "Hosting", "Production"],
+      githubUrl: "https://github.com/iamrazzz77",
+      liveUrl: "https://firstsaudifactory.com",
+      details: {
+        role: "Lead Full-Stack Developer & System Owner",
+        period: "2026 — Present",
+        highlights: [
+          "Independently architected, designed, and built the entire frontend and backend in Next.js.",
+          "Handled complete production hosting setup, domain/DNS configuration, SSL, and deployment.",
+          "Manage ongoing performance optimization, security updates, and live production operations."
+        ]
+      }
+    },
+    {
+      id: "proj-idarat-al-khair",
+      slug: "idarat-al-khair-company",
+      title: "Idarat Al Khair Company — Web Platform",
+      category: "Full-Stack / Next.js",
+      featured: true,
+      period: "2026 — Present",
+      summary: "Solo-engineered Next.js full-stack business platform for Idarat Al Khair Company with complete frontend, backend, hosting, and daily maintenance.",
+      image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800",
+      tags: ["Next.js", "Backend API", "UI/UX Design", "Hosting", "Daily Maintenance"],
+      githubUrl: "https://github.com/iamrazzz77",
+      liveUrl: "https://www.idaratalkhaircompany.com/",
+      details: {
+        role: "Solo Full-Stack Developer & Maintainer",
+        period: "2026 — Present",
+        highlights: [
+          "Built frontend, backend logic, and responsive UI/UX design solo using Next.js.",
+          "Configured production hosting environment, domain routing, and automated deployments.",
+          "Actively manage daily website maintenance, content/feature updates, and uptime monitoring."
         ]
       }
     },
@@ -212,9 +256,11 @@ export const portfolioData = {
         "Oversee RVM Smart Recycling Kiosks deployed across major public hubs including Granada Mall, Riyadh.",
         "Support software, hardware, touchscreen UI, and connectivity troubleshooting across deployed kiosk systems.",
         "Manage IT infrastructure, server administration, SQL databases, networking, and security protocols.",
-        "Develop and maintain web platforms and software automation systems for enterprise operations."
+        "Develop and maintain web platforms and software automation systems for enterprise operations.",
+        "Independently designed, built (Next.js full-stack), hosted, and actively maintain production company websites including First Saudi Factory (firstsaudifactory.com) and Idarat Al Khair Company (idaratalkhaircompany.com) on a daily basis."
       ],
       skillsUsed: [
+        "Next.js",
         "RVM Technology",
         "Logistics Tech",
         "IT Infrastructure",

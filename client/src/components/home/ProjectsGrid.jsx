@@ -142,15 +142,29 @@ export const ProjectsGrid = () => {
                             <ArrowRight className="w-3.5 h-3.5 group-hover/link:translate-x-1 transition-transform" />
                           </Link>
 
-                          <a
-                            href={project.githubUrl}
-                            target="_blank"
-                            rel="noreferrer"
-                            className="p-1.5 rounded-lg text-slate-400 hover:text-slate-100 hover:bg-slate-800 transition-colors"
-                            title="GitHub Code Repository"
-                          >
-                            <Github className="w-4 h-4" />
-                          </a>
+                          <div className="flex items-center gap-2">
+                            {project.liveUrl && project.liveUrl !== '#' && (
+                              <a
+                                href={project.liveUrl}
+                                target="_blank"
+                                rel="noreferrer"
+                                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 hover:bg-emerald-500/20 font-mono text-[11px] font-medium transition-colors"
+                                title="Visit Live Website"
+                              >
+                                <span>Live Site</span>
+                                <ExternalLink className="w-3 h-3" />
+                              </a>
+                            )}
+                            <a
+                              href={project.githubUrl}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="p-1.5 rounded-lg text-slate-400 hover:text-slate-100 hover:bg-slate-800 transition-colors"
+                              title="GitHub Code Repository"
+                            >
+                              <Github className="w-4 h-4" />
+                            </a>
+                          </div>
                         </div>
                       </div>
                     </div>

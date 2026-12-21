@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 
 export const TechMarquee = () => {
   const techItems = [
+    { name: 'Next.js', icon: '▲' },
     { name: 'React.js', icon: '⚡' },
     { name: 'Node.js & Express', icon: '🟢' },
     { name: 'SQL Databases', icon: '🛢️' },

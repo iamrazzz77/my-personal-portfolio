@@ -70,6 +70,20 @@ export const ProjectDetail = () => {
           <p className="text-lg text-slate-300 leading-relaxed max-w-3xl">
             {project.summary}
           </p>
+
+          {project.liveUrl && project.liveUrl !== '#' && (
+            <div className="pt-2">
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 hover:bg-emerald-500/20 font-mono text-xs font-semibold transition-all"
+              >
+                <span>Visit Live Website</span>
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </div>
+          )}
         </div>
 
         {/* Featured Case Study Detailed Content */}
