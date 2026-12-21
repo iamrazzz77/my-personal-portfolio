@@ -8,9 +8,15 @@ export const AuthProvider = ({ children }) => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    // Only check admin session when visiting admin routes to avoid unnecessary network overhead on public pages
+    if (!window.location.pathname.startsWith('/admin')) {
+      setLoading(false);
+      return;
+    }
+
     const checkAdmin = async () => {
       try {
-        const res = await axios.get('/api/auth/me', { withCredentials: true });
+        const res = await axios.get('/api/auth/me', { withCredentials: true, timeout: 3000 });
         if (res.data?.success) {
           setAdmin(res.data.user);
         }

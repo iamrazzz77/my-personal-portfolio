@@ -11,14 +11,17 @@ export const Hero3DBackground = () => {
 
     let width = (canvas.width = canvas.parentElement.offsetWidth);
     let height = (canvas.height = canvas.parentElement.offsetHeight);
+    let canvasRect = canvas.getBoundingClientRect();
+    let isInView = true;
 
     const handleResize = () => {
       if (!canvas || !canvas.parentElement) return;
       width = canvas.width = canvas.parentElement.offsetWidth;
       height = canvas.height = canvas.parentElement.offsetHeight;
+      canvasRect = canvas.getBoundingClientRect();
     };
 
-    window.addEventListener('resize', handleResize);
+    window.addEventListener('resize', handleResize, { passive: true });
 
     // Mouse tracking for interactive 3D distortion
     const mouse = {
@@ -29,15 +32,15 @@ export const Hero3DBackground = () => {
     };
 
     const handleMouseMove = (e) => {
-      const rect = canvas.getBoundingClientRect();
-      mouse.targetX = e.clientX - rect.left;
-      mouse.targetY = e.clientY - rect.top;
+      mouse.targetX = e.clientX - canvasRect.left;
+      mouse.targetY = e.clientY - canvasRect.top;
     };
 
-    window.addEventListener('mousemove', handleMouseMove);
+    window.addEventListener('mousemove', handleMouseMove, { passive: true });
 
-    // Particle nodes for 3D Mesh
-    const numParticles = Math.min(Math.floor((width * height) / 12000), 65);
+    // Particle nodes for 3D Mesh (lighter on mobile for smooth FPS)
+    const maxParticles = width < 768 ? 22 : 45;
+    const numParticles = Math.min(Math.floor((width * height) / 14000), maxParticles);
     const particles = [];
 
     for (let i = 0; i < numParticles; i++) {
@@ -128,9 +131,10 @@ export const Hero3DBackground = () => {
 
           const dx = p1.projX - p2.projX;
           const dy = p1.projY - p2.projY;
-          const dist = Math.sqrt(dx * dx + dy * dy);
+          const distSq = dx * dx + dy * dy;
 
-          if (dist < 110) {
+          if (distSq < 12100) {
+            const dist = Math.sqrt(distSq);
             const alpha = (1 - dist / 110) * 0.25 * p1.scale;
             ctx.beginPath();
             ctx.moveTo(p1.projX, p1.projY);
@@ -190,12 +194,38 @@ export const Hero3DBackground = () => {
       animationFrameId = requestAnimationFrame(render);
     };
 
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        isInView = entry.isIntersecting;
+        if (isInView && !animationFrameId && !document.hidden) {
+          animationFrameId = requestAnimationFrame(render);
+        } else if (!isInView && animationFrameId) {
+          cancelAnimationFrame(animationFrameId);
+          animationFrameId = null;
+        }
+      },
+      { threshold: 0.01 }
+    );
+    observer.observe(canvas);
+
+    const handleVisibility = () => {
+      if (document.hidden && animationFrameId) {
+        cancelAnimationFrame(animationFrameId);
+        animationFrameId = null;
+      } else if (!document.hidden && isInView && !animationFrameId) {
+        animationFrameId = requestAnimationFrame(render);
+      }
+    };
+    document.addEventListener('visibilitychange', handleVisibility);
+
     render();
 
     return () => {
+      observer.disconnect();
+      document.removeEventListener('visibilitychange', handleVisibility);
       window.removeEventListener('resize', handleResize);
       window.removeEventListener('mousemove', handleMouseMove);
-      cancelAnimationFrame(animationFrameId);
+      if (animationFrameId) cancelAnimationFrame(animationFrameId);
     };
   }, []);
 

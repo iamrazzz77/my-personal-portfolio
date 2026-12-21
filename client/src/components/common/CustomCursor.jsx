@@ -21,7 +21,7 @@ export const CustomCursor = () => {
     }
 
     const moveCursor = (e) => {
-      setIsVisible(true);
+      setIsVisible((prev) => (prev ? prev : true));
       cursorX.set(e.clientX);
       cursorY.set(e.clientY);
       ringX.set(e.clientX);
@@ -44,8 +44,8 @@ export const CustomCursor = () => {
       setIsVisible(false);
     };
 
-    window.addEventListener('mousemove', moveCursor);
-    window.addEventListener('mouseover', handleMouseOver);
+    window.addEventListener('mousemove', moveCursor, { passive: true });
+    window.addEventListener('mouseover', handleMouseOver, { passive: true });
     document.addEventListener('mouseleave', handleMouseLeave);
 
     return () => {
