@@ -56,6 +56,15 @@ export const ProjectDetail = () => {
             <span className="px-3 py-1 rounded-full text-xs font-mono bg-sky-500/20 text-sky-300 border border-sky-500/40">
               {project.category}
             </span>
+            {project.status && (
+              <span className={`px-3 py-1 rounded-full text-xs font-mono font-semibold border ${
+                project.status.includes('Launch Ready')
+                  ? 'bg-amber-500/20 text-amber-300 border-amber-500/40'
+                  : 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40'
+              }`}>
+                {project.status}
+              </span>
+            )}
             {isFeaturedCaseStudy && (
               <span className="px-3 py-1 rounded-full text-xs font-mono bg-amber-500/20 text-amber-300 border border-amber-500/40 flex items-center gap-1">
                 <Activity className="w-3.5 h-3.5" /> Flagship Case Study

@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Activity, GitCommit, ArrowUpRight, CheckCircle2, Clock, Cpu, RefreshCw, Sparkles, Terminal, Edit3 } from 'lucide-react';
+import { Activity, GitCommit, ArrowUpRight, CheckCircle2, Clock, Cpu, RefreshCw, Sparkles, Terminal } from 'lucide-react';
 import { useLiveWork } from '../../context/LiveWorkContext';
 import { Card3D } from '../common/Card3D';
 
@@ -43,13 +43,6 @@ export const CurrentWorkSection = () => {
               <RefreshCw className={`w-3.5 h-3.5 ${githubLoading ? 'animate-spin text-sky-400' : ''}`} />
               <span>Sync GitHub</span>
             </button>
-            <Link
-              to="/admin/dashboard"
-              className="px-3.5 py-2.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 text-slate-300 hover:text-sky-400 border border-slate-800 text-xs font-mono transition-all flex items-center gap-1.5 transform hover:-translate-y-0.5"
-            >
-              <Edit3 className="w-3.5 h-3.5 text-sky-400" />
-              <span>Admin Live Update</span>
-            </Link>
           </div>
         </div>
 
@@ -97,7 +90,11 @@ export const CurrentWorkSection = () => {
                   <div className="space-y-2 bg-slate-950/60 p-4 rounded-2xl border border-slate-800/80 translate-z-10">
                     <div className="flex items-center justify-between text-xs font-mono">
                       <span className="text-slate-300 font-semibold flex items-center gap-2">
-                        <Sparkles className="w-3.5 h-3.5 text-amber-400" /> Milestone Completion Stage
+                        <Sparkles className="w-3.5 h-3.5 text-amber-400" />
+                        <span>Milestone Completion Stage</span>
+                        <span className="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">
+                          Auto-Synced
+                        </span>
                       </span>
                       <span className="text-emerald-400 font-extrabold text-sm">{currentWork.progressPercent}%</span>
                     </div>

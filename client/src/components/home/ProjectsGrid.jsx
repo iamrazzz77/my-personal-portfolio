@@ -109,6 +109,15 @@ export const ProjectsGrid = () => {
                       <span className="absolute top-3 left-3 px-2.5 py-1 rounded-md text-[10px] font-mono bg-slate-950/80 text-sky-300 border border-slate-800 translate-z-20">
                         {project.category}
                       </span>
+                      {project.status && (
+                        <span className={`absolute top-3 right-3 px-2.5 py-1 rounded-md text-[10px] font-mono font-semibold border translate-z-20 ${
+                          project.status.includes('Launch Ready')
+                            ? 'bg-amber-500/20 text-amber-300 border-amber-500/40'
+                            : 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40'
+                        }`}>
+                          {project.status}
+                        </span>
+                      )}
                     </div>
 
                     {/* Body */}

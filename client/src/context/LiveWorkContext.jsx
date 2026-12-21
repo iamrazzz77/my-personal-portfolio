@@ -2,28 +2,41 @@ import React, { createContext, useContext, useState, useEffect } from 'react';
 
 const LiveWorkContext = createContext();
 
+const STORAGE_KEY = 'fsk_current_work_v3';
+
 const initialCurrentWork = {
-  title: "Reverse Vending Machine (RVM) Smart Recycling Platform",
-  subtitle: "Hardware-to-Cloud Telemetry & Real-Time Operational Analytics",
-  statusTag: "⚡ ACTIVE PRODUCTION / IN-DEVELOPMENT",
-  progressPercent: 88,
-  currentTask: "Integrating IoT telemetry sensor logs, automated bin fill-level alerts, and SQL transactional ledger for Granada Mall, Riyadh.",
+  title: "Logistics, Waste Management & Smart RVM Fleet (YC301 & SN1)",
+  subtitle: "Petro Rabigh, Diriyah & Granada Mall Deployments • Hardware-to-Cloud Telemetry",
+  statusTag: "⚡ ACTIVE WASTE MANAGEMENT & LOGISTICS SYSTEMS",
+  progressPercent: 92,
+  autoSyncProgress: true,
+  currentTask: "Managing RVM YC301 & SN1 software configurations, Petro Rabigh & Diriyah consignment deliveries, daily operational updates, and SQL transactional ledgers.",
   milestoneTasks: [
-    "Optical sensor payload validation & security token authentication",
-    "Express backend REST API & SQL database transactional ledger",
-    "Real-time React dashboard with Chart.js analytics for kiosk management",
-    "Linux system service configuration & remote uptime monitoring"
+    "Petro Rabigh & Diriyah RVM software configuration, commissioning & delivery",
+    "RVM YC301 & SN1 hardware-to-cloud telemetry & daily operational updates",
+    "Indexed SQL transactional ledger ensuring 100% zero double-counting",
+    "Real-time React operations dashboard & 80% bin fill-level fleet alerts"
   ],
-  techStack: ["React.js", "Node.js", "Express", "SQL / MongoDB", "IoT Telemetry", "Tailwind CSS", "Linux"],
+  techStack: ["RVM YC301 & SN1", "Waste Management", "Logistics Tech", "AI (ChatGPT / Claude / Gemini)", "Next.js", "React.js", "Node.js", "SQL / MongoDB"],
   repoUrl: "https://github.com/iamrazzz77",
   liveUrl: "#",
   lastUpdated: new Date().toISOString()
 };
 
+const computeDynamicProgress = (tasksCount, commitCount, pushEventCount) => {
+  const base = Math.min(82, 66 + tasksCount * 4);
+  const activityBoost = Math.min(16, commitCount * 2 + pushEventCount * 2);
+  return Math.min(98, base + activityBoost);
+};
+
 export const LiveWorkProvider = ({ children }) => {
   const [currentWork, setCurrentWork] = useState(() => {
-    const saved = localStorage.getItem('fsk_current_work');
-    return saved ? JSON.parse(saved) : initialCurrentWork;
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      return saved ? { ...initialCurrentWork, ...JSON.parse(saved) } : initialCurrentWork;
+    } catch {
+      return initialCurrentWork;
+    }
   });
 
   const [githubCommits, setGithubCommits] = useState([]);
@@ -61,6 +74,22 @@ export const LiveWorkProvider = ({ children }) => {
 
         if (formattedCommits.length > 0) {
           setGithubCommits(formattedCommits.slice(0, 5));
+          const latestEventDate = pushEvents[0]?.created_at || new Date().toISOString();
+          setCurrentWork(prev => {
+            if (prev.autoSyncProgress === false) return prev;
+            const nextProgress = computeDynamicProgress(
+              (prev.milestoneTasks || []).length,
+              formattedCommits.length,
+              pushEvents.length
+            );
+            const updated = {
+              ...prev,
+              progressPercent: nextProgress,
+              lastUpdated: latestEventDate
+            };
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
+            return updated;
+          });
         } else {
           setFallbackCommits();
         }
@@ -104,10 +133,11 @@ export const LiveWorkProvider = ({ children }) => {
     const newData = {
       ...currentWork,
       ...updatedData,
+      autoSyncProgress: updatedData.autoSyncProgress ?? false,
       lastUpdated: new Date().toISOString()
     };
     setCurrentWork(newData);
-    localStorage.setItem('fsk_current_work', JSON.stringify(newData));
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(newData));
 
     // Optional sync to backend API
     fetch('/api/portfolio/current-work', {

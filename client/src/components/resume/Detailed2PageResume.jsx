@@ -8,9 +8,8 @@ export const Detailed2PageResume = forwardRef((props, ref) => {
 
   const currentRole = experience[0];
   const previousRoles = experience.slice(1);
-  const rvmProject = projects[0];
-  const cryptoProject = projects[1];
-  const placementProject = projects[2];
+  const rvmProject = projects.find(p => p.id === 'proj-rvm') || projects[0];
+  const otherProjects = projects.filter(p => p.id !== rvmProject.id);
 
   return (
     <div
@@ -134,10 +133,15 @@ export const Detailed2PageResume = forwardRef((props, ref) => {
               <span>■ Additional Software Engineering Projects</span>
             </h2>
             <div className="grid grid-cols-1 gap-3">
-              {[cryptoProject, placementProject].map((p) => (
+              {otherProjects.map((p) => (
                 <div key={p.id} className="p-3 rounded bg-slate-50 border border-slate-200">
                   <div className="flex justify-between items-baseline font-bold text-slate-900 text-xs">
-                    <span>{p.title}</span>
+                    <span>
+                      {p.title}
+                      {p.liveUrl && p.liveUrl !== '#' && (
+                        <span className="ml-2 text-[10px] font-mono font-normal text-sky-700">({p.liveUrl})</span>
+                      )}
+                    </span>
                     <span className="text-[10px] font-mono text-slate-500">{p.period}</span>
                   </div>
                   <div className="text-[10.5px] font-mono text-sky-700 font-semibold">{p.category} | Role: {p.details?.role}</div>

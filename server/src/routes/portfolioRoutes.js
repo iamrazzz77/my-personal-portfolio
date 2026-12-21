@@ -6,7 +6,7 @@ const router = express.Router();
 
 router.get('/profile', getProfile);
 router.get('/current-work', getCurrentWork);
-router.put('/current-work', updateCurrentWork);
+router.put('/current-work', protectAdmin, updateCurrentWork);
 router.get('/projects', getProjects);
 router.get('/projects/:slug', getProjectBySlug);
 

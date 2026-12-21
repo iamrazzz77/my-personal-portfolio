@@ -4,7 +4,7 @@ export const portfolioData = {
     title: "Software Engineer | IT Engineer | Logistics Technology & Systems",
     tagline: "Bridging software engineering, IT infrastructure, and logistics technology platforms.",
     positioningStatement: "Systems & Software Engineer with a career story spanning Software Engineering → IT Engineering → Logistics Technology → Software + Hardware Integration → System Management → Technical Ownership & Leadership.",
-    summary: "Systems & Software Engineer with hands-on experience in full-stack web development, enterprise IT infrastructure, and logistics technology platforms. Currently working as an IT Engineer at First Saudi Company in Riyadh, managing Reverse Vending Machine (RVM) smart recycling kiosks, REST API telemetry, SQL databases, and hardware-software integration. Experienced in collaborating with senior management and operational teams to deliver reliable system deployment, hardware diagnostics, network security, and technical troubleshooting.",
+    summary: "Systems & Software Engineer with hands-on experience in full-stack web development (Next.js, React, Node.js), enterprise IT infrastructure, waste management & logistics technology platforms, and AI-accelerated engineering (ChatGPT, Claude, Google Gemini). Currently working as an IT Engineer at First Saudi Company in Riyadh, managing Reverse Vending Machine (RVM) smart recycling & waste management kiosks, REST API telemetry, SQL databases, and end-to-end company web & digital brand operations.",
     location: "Riyadh, Saudi Arabia",
     education: "B.Tech in Computer Science & Engineering",
     avatarInitials: "FS",
@@ -36,7 +36,8 @@ export const portfolioData = {
     subtitle: "Software + IT Infrastructure + Hardware + Logistics Operations",
     summary: "Engineering end-to-end smart recycling kiosk platforms and logistics telemetry pipelines connecting physical Reverse Vending Machine (RVM) sensors directly to cloud backend APIs, transactional SQL ledgers, and real-time operational analytics dashboards.",
     highlights: [
-      "Manage Reverse Vending Machine (RVM) operational platforms and technical kiosk hardware configurations in major public hubs including Granada Mall, Riyadh.",
+      "Manage Reverse Vending Machine (RVM) operational platforms and technical kiosk hardware/software configurations (YC301 & SN1 models) across Granada Mall, Diriyah, and Petro Rabigh consignments.",
+      "Completed end-to-end software configuration, commissioning, and successful delivery for Petro Rabigh and Diriyah RVM deployments with daily operational update monitoring.",
       "Integrate optical sensors and barcode scanner telemetry payloads over Node.js & Express REST endpoints.",
       "Maintain indexed SQL database transactional ledgers for real-time deposit metrics and zero double-counting.",
       "Deliver hardware diagnostics, touchscreen interface support, network connectivity troubleshooting, and system maintenance."
@@ -99,7 +100,7 @@ export const portfolioData = {
       name: "SOFTWARE ENGINEERING",
       order: 1,
       icon: "Code2",
-      skills: ["Next.js", "React.js", "Node.js", "Express.js", "JavaScript (ES6+)", "PHP", "C++", "REST APIs", "Production Hosting & Deployment", "Data Structures & Algorithms"]
+      skills: ["Next.js", "React.js", "Node.js", "Express.js", "JavaScript (ES6+)", "PHP", "C++", "REST APIs", "AI Workflows (ChatGPT, Claude, Gemini)", "Production Hosting & Deployment", "Data Structures & Algorithms"]
     },
     {
       name: "IT ENGINEERING",
@@ -111,7 +112,7 @@ export const portfolioData = {
       name: "LOGISTICS TECHNOLOGY",
       order: 3,
       icon: "Workflow",
-      skills: ["Reverse Vending Machine (RVM) Platform Operations", "Kiosk Hardware & Touchscreen UI Systems", "Hardware-to-Cloud Telemetry Integration", "Operational Uptime & Maintenance"]
+      skills: ["Waste Management & Smart Recycling Systems", "Reverse Vending Machine (RVM) Platform Operations", "Kiosk Hardware & Touchscreen UI Systems", "Hardware-to-Cloud Telemetry Integration", "Operational Uptime & Maintenance"]
     },
     {
       name: "DATABASES",
@@ -134,19 +135,19 @@ export const portfolioData = {
       title: "Reverse Vending Machine Recycling Platform",
       category: "Logistics Technology / IoT + Full-Stack",
       featured: true,
-      period: "2024 — Present",
-      summary: "Production smart recycling platform connecting physical Reverse Vending Machine (RVM) sensors via REST APIs to a Node.js backend and React analytics dashboard deployed in Granada Mall, Riyadh.",
+      period: "2026 — Present",
+      summary: "Production smart recycling & waste management platform connecting physical Reverse Vending Machine (RVM YC301 & SN1) sensors via REST APIs to a Node.js backend and React analytics dashboard across Granada Mall, Diriyah, and Petro Rabigh.",
       image: "/images/rvm/rvm-granada-mall-riyadh.jpg",
-      tags: ["RVM Technology", "Logistics Tech", "React", "Node.js", "SQL", "Express", "IoT"],
+      tags: ["RVM YC301 & SN1", "Waste Management", "Logistics Tech", "Petro Rabigh & Diriyah", "React", "Node.js", "SQL", "IoT"],
       githubUrl: "https://github.com/iamrazzz77",
       liveUrl: "#",
       details: {
         role: "IT & Systems Engineer",
-        period: "2024 — Present",
+        period: "2026 — Present",
         highlights: [
-          "Manage Reverse Vending Machine (RVM) systems, platform operations, and kiosk hardware diagnostics.",
-          "Oversee smart recycling kiosks in major public spaces including Granada Mall, Riyadh.",
-          "Integrate optical sensors and barcode scanners with Express REST endpoints and SQL database records.",
+          "Completed end-to-end software setup, commissioning, and successful delivery of RVM YC301 & SN1 machines for Petro Rabigh consignment and Diriyah deployments.",
+          "Oversee smart recycling & waste management kiosks in major public hubs including Granada Mall (Riyadh), Diriyah, and Petro Rabigh with daily status updates.",
+          "Integrate optical sensors and barcode scanners with Express REST endpoints and indexed SQL database records.",
           "Deliver connectivity troubleshooting, touchscreen UI maintenance, and automated threshold alerts."
         ]
       }
@@ -157,19 +158,20 @@ export const portfolioData = {
       title: "First Saudi Factory — Corporate Platform",
       category: "Full-Stack / Next.js",
       featured: true,
-      period: "2026 — Present",
-      summary: "End-to-end Next.js full-stack corporate platform for First Saudi Company — independently designed, developed, hosted, and managed in production.",
-      image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
-      tags: ["Next.js", "React", "Full-Stack", "UI/UX Design", "Hosting", "Production"],
+      period: "2026 — Completed & Live",
+      status: "Completed • Live",
+      summary: "Completed end-to-end Next.js full-stack corporate platform for First Saudi Company — independently designed, developed, hosted, and continuously maintained with UI updates, visual assets, and digital brand management.",
+      image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=85&w=1200",
+      tags: ["Next.js", "React", "Full-Stack", "UI/UX & Visual Design", "Hosting", "Completed"],
       githubUrl: "https://github.com/iamrazzz77",
       liveUrl: "https://firstsaudifactory.com",
       details: {
-        role: "Lead Full-Stack Developer & System Owner",
-        period: "2026 — Present",
+        role: "Lead Full-Stack Developer & Digital Operations Owner",
+        period: "2026 — Completed & Live",
         highlights: [
-          "Independently architected, designed, and built the entire frontend and backend in Next.js.",
-          "Handled complete production hosting setup, domain/DNS configuration, SSL, and deployment.",
-          "Manage ongoing performance optimization, security updates, and live production operations."
+          "Completed full-stack Next.js frontend, backend, UI/UX design, and visual/photo asset curation independently.",
+          "Handled complete production hosting setup, domain/DNS configuration, SSL, and ongoing feature/UI enhancements.",
+          "Manage continuous website maintenance, visual content updates, and aligned company social media presence."
         ]
       }
     },
@@ -179,19 +181,43 @@ export const portfolioData = {
       title: "Idarat Al Khair Company — Web Platform",
       category: "Full-Stack / Next.js",
       featured: true,
-      period: "2026 — Present",
-      summary: "Solo-engineered Next.js full-stack business platform for Idarat Al Khair Company with complete frontend, backend, hosting, and daily maintenance.",
-      image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800",
-      tags: ["Next.js", "Backend API", "UI/UX Design", "Hosting", "Daily Maintenance"],
+      period: "2026 — Completed & Live",
+      status: "Completed • Live",
+      summary: "Completed solo-engineered Next.js full-stack platform for Idarat Al Khair Company — covering frontend, backend, custom UI/photo design, hosting, daily maintenance, and social media management.",
+      image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=85&w=1200",
+      tags: ["Next.js", "Backend API", "UI/UX & Photo Design", "Hosting", "Social Media", "Completed"],
       githubUrl: "https://github.com/iamrazzz77",
       liveUrl: "https://www.idaratalkhaircompany.com/",
       details: {
-        role: "Solo Full-Stack Developer & Maintainer",
-        period: "2026 — Present",
+        role: "Solo Full-Stack Developer & Digital Brand Lead",
+        period: "2026 — Completed & Live",
         highlights: [
-          "Built frontend, backend logic, and responsive UI/UX design solo using Next.js.",
-          "Configured production hosting environment, domain routing, and automated deployments.",
-          "Actively manage daily website maintenance, content/feature updates, and uptime monitoring."
+          "Completed frontend, backend architecture, custom UI/UX, and photo/graphic design solo using Next.js.",
+          "Configured production hosting environment, domain routing, and automated deployments with regular UI feature updates.",
+          "Actively manage daily website maintenance, uptime monitoring, visual media production, and all company social media channels."
+        ]
+      }
+    },
+    {
+      id: "proj-maseel",
+      slug: "maseel-web-platform",
+      title: "Maseel — Full-Stack Web Platform",
+      category: "Full-Stack / Next.js",
+      featured: true,
+      period: "2026 — Completed",
+      status: "Completed • Launch Ready",
+      summary: "Completed Next.js full-stack web platform — frontend, backend, custom UI/photo design, and production build 100% completed and ready for official launch.",
+      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=85&w=1200",
+      tags: ["Next.js", "Full-Stack", "UI/UX & Photo Design", "Completed"],
+      githubUrl: "https://github.com/iamrazzz77",
+      liveUrl: "#",
+      details: {
+        role: "Full-Stack Developer & Product Designer",
+        period: "2026 — Completed",
+        highlights: [
+          "Completed end-to-end Next.js development, backend workflows, UI/UX, and visual/photo design.",
+          "Engineered responsive full-stack architecture tested across all desktop and mobile devices.",
+          "100% build, testing, and production readiness completed — ready for immediate public launch."
         ]
       }
     },
@@ -250,23 +276,30 @@ export const portfolioData = {
       period: "May '26 — Present",
       current: true,
       type: "Full-Time",
-      description: "Managing Reverse Vending Machine (RVM) platforms, logistics technology, IT infrastructure, SQL databases, web platforms, and software automation systems.",
+      description: "Managing smart waste management & Reverse Vending Machine (RVM) platforms, logistics technology, IT infrastructure, SQL databases, Next.js web platforms, and AI-assisted digital operations.",
       responsibilities: [
-        "Manage Reverse Vending Machine (RVM) systems, operational platforms, and technical kiosk infrastructure.",
-        "Oversee RVM Smart Recycling Kiosks deployed across major public hubs including Granada Mall, Riyadh.",
+        "Manage smart waste management & Reverse Vending Machine (RVM YC301 & SN1) systems, operational platforms, and technical kiosk infrastructure.",
+        "Completed full software configuration, commissioning, and successful delivery for Petro Rabigh consignment and Diriyah RVM deployments, maintaining daily operational updates.",
+        "Oversee RVM Smart Recycling & Waste Management Kiosks deployed across major public hubs including Granada Mall (Riyadh), Diriyah, and Petro Rabigh.",
         "Support software, hardware, touchscreen UI, and connectivity troubleshooting across deployed kiosk systems.",
         "Manage IT infrastructure, server administration, SQL databases, networking, and security protocols.",
         "Develop and maintain web platforms and software automation systems for enterprise operations.",
-        "Independently designed, built (Next.js full-stack), hosted, and actively maintain production company websites including First Saudi Factory (firstsaudifactory.com) and Idarat Al Khair Company (idaratalkhaircompany.com) on a daily basis."
+        "Independently completed Next.js full-stack builds, hosting, and ongoing UI/feature updates for First Saudi Factory (firstsaudifactory.com), Idarat Al Khair Company (idaratalkhaircompany.com), and Maseel.",
+        "Own end-to-end digital brand operations including daily website maintenance, custom UI & photo/graphic design, and management of all company social media channels.",
+        "Leverage leading AI platforms (ChatGPT, Claude, Google Gemini) and prompt engineering to accelerate full-stack development, automation, UI/visual design, and digital content workflows."
       ],
       skillsUsed: [
         "Next.js",
-        "RVM Technology",
+        "Waste Management",
+        "RVM YC301 & SN1",
         "Logistics Tech",
+        "AI (ChatGPT / Claude / Gemini)",
         "IT Infrastructure",
         "SQL Databases",
         "Hardware Diagnostics",
         "Web Development",
+        "UI & Photo Design",
+        "Social Media Ops",
         "Networking & Security"
       ],
       workplaceImages: [
@@ -431,11 +464,11 @@ export const portfolioData = {
     myRole: "IT & Systems Engineer at First Saudi Company — responsible for hardware-software integration, REST API telemetry validation, SQL transactional ledger indexing, kiosk touchscreen maintenance, and operational dashboard monitoring.",
     technology: ["RVM Technology", "Node.js", "Express.js", "React.js", "SQL Databases", "IoT Optical Sensors", "Barcode Scanners", "REST Telemetry"],
     implementation: "Designed and deployed Node.js Express REST endpoints that parse telemetry JSON payloads sent by optical sensors upon item insertion. Configured indexed SQL transactional procedures to execute atomic ledger updates, preventing duplicate point claims.",
-    operationalContribution: "Delivered on-site and remote hardware diagnostics across Granada Mall kiosk units, configured touchscreen UI drivers, set up automated alert webhooks for 80% bin capacity thresholds, and ensured system uptime.",
+    operationalContribution: "Delivered complete software configuration, commissioning, and on-site/remote diagnostics for RVM YC301 & SN1 units across Petro Rabigh consignment, Diriyah, and Granada Mall (Riyadh) with daily operational tracking and 80% bin capacity alert webhooks.",
     results: [
-      { label: "Deployment Hubs", value: "Granada Mall, Riyadh" },
-      { label: "Ledger Accuracy", value: "100% Zero Double-Counting" },
-      { label: "Telemetry Pipeline", value: "Real-Time REST APIs" }
+      { label: "Deployment Hubs", value: "Granada Mall, Diriyah & Petro Rabigh" },
+      { label: "RVM Models Setup", value: "YC301 & SN1 Commissioned" },
+      { label: "Ledger Accuracy", value: "100% Zero Double-Counting" }
     ],
     visualFlow: [
       { stage: "Hardware", desc: "Optical sensors & barcode scanners in physical RVM kiosks" },

@@ -187,8 +187,8 @@ export const IdBadgeCard = () => {
                   </div>
 
                   <div className="w-full flex items-center justify-between text-[8.5px] font-mono text-slate-400 dark:text-slate-500 font-bold px-0.5">
-                    <span>FSK-89240-PRO</span>
-                    <span>LIGHTWIND UI</span>
+                    <span>ID NO. 44 • FSK-SA</span>
+                    <span>VERIFIED 2026</span>
                   </div>
                 </div>
 
@@ -240,7 +240,7 @@ export const IdBadgeCard = () => {
                 <div className="mt-2.5 space-y-1.5 text-left font-mono">
                   <div className="p-1.5 rounded-lg bg-slate-800/60 border border-slate-700/60 flex items-center justify-between">
                     <span className="text-[8.5px] text-slate-400 uppercase font-bold">ID Number</span>
-                    <span className="text-[10px] font-bold text-sky-300">FSK-2026-SA</span>
+                    <span className="text-[10px] font-bold text-sky-300">#44 (FSK-44)</span>
                   </div>
 
                   <div className="p-1.5 rounded-lg bg-slate-800/60 border border-slate-700/60 flex items-center justify-between">
